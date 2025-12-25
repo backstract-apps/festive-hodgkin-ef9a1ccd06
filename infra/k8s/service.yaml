@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: festive-hodgkin-ef9a1ccd06-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: festive-hodgkin-ef9a1ccd06
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
